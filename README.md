@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1A2A,100:00D9FF&height=220&section=header&text=ANGGA&fontSize=52&fontColor=FFFFFF&animation=twinkling&desc=Mechatronics%20Student%20%7C%20AI%20%26%20Embedded%20Systems&descSize=16&descAlignY=64&descColor=00D9FF" width="100%" alt="Angga profile banner" />
+<img src="assets/banner.svg" width="100%" alt="Angga profile banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=680&lines=Building+AI+tools+for+real-world+use;Computer+vision+and+robotics+student;Automation+for+education+and+workplace+health" alt="Typing introduction" />
 

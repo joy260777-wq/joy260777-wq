@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1A2A"/>
+      <stop offset="1" stop-color="#00334D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D9FF"/>
+      <stop offset="1" stop-color="#39D353"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="130" fill="#00D9FF" opacity="0.10"/>
+  <circle cx="90" cy="280" r="150" fill="#39D353" opacity="0.08"/>
+  <path d="M0 235 C 200 185, 350 285, 600 235 S 1000 185, 1200 235 L1200 300 L0 300 Z" fill="#00D9FF" opacity="0.14"/>
+  <path d="M0 260 C 220 215, 420 300, 650 260 S 1020 220, 1200 260 L1200 300 L0 300 Z" fill="#39D353" opacity="0.12"/>
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="10" fill="#FFFFFF">ANGGA</text>
+  <rect x="470" y="150" width="260" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="600" y="198" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#BFEFFF">Mechatronics Student | AI &amp; Embedded Systems</text>
+</svg>
