@@ -17,8 +17,6 @@
 
 ---
 
-<img align="right" src="https://media.giphy.com/media/L1R1tvI9svkIWwVpVy/giphy.gif" width="170" alt="Developer animation"/>
-
 ### Hello World, I'm Angga 👋
 
 > [!NOTE]
@@ -84,7 +82,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joy260777-wq&bg_color=0B1A2A&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="96%" alt="Contribution activity graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joy260777-wq/joy260777-wq/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joy260777-wq/joy260777-wq/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution activity graph" src="https://raw.githubusercontent.com/joy260777-wq/joy260777-wq/output/github-contribution-grid-snake.svg" width="96%">
+</picture>
 
 <br/>
 
