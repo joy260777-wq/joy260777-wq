@@ -25,7 +25,7 @@
 > 🚀 **Who I Am:** A mechatronics engineering student at Universitas Negeri Yogyakarta, Indonesia, building practical software where AI, computer vision, and embedded systems meet real problems.
 
 > [!TIP]
-> 🌐 **What I Build:** Face recognition with liveness checks, ergonomic posture analysis from camera, lightweight web apps, and automation tools for small communities.
+> 🌐 **What I Build:** Face recognition with liveness checks, lightweight web applications, and automation tools for small communities.
 
 > [!IMPORTANT]
 > 🎯 **Current Focus:** Open-source tools that run on ordinary hardware and help people who cannot afford expensive commercial systems.
@@ -66,21 +66,9 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🔐 <a href="https://github.com/joy260777-wq/smart-lock-liveness">Smart Lock &amp; Liveness</a></h4>
-      <p>Prototype absensi wajah anti-foto dengan pemeriksaan kedipan, OpenCV YuNet/SFace, kendali servo Arduino, dan logging SQLite.</p>
+      <p>A face-attendance prototype with anti-photo blink checking, OpenCV YuNet/SFace, Arduino servo control, and SQLite logging.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>Flask</code> <code>Arduino</code> <code>SQLite</code></p>
       <p><a href="https://github.com/joy260777-wq/smart-lock-liveness"><strong>View repository →</strong></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧍 Ergonomic Posture Analysis</h4>
-      <p><em>In progress:</em> evaluasi postur berbasis kamera dengan analisis sudut sendi dan penilaian risiko RULA, REBA, QEC, NIOSH, dan OWAS.</p>
-      <p><code>Python</code> <code>MediaPipe</code> <code>Computer Vision</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🐑 Smart Sheep Monitoring</h4>
-      <p><em>In progress:</em> sistem pemantauan kamera dan sensor berbiaya rendah untuk peternakan kambing/domba skala kecil di Bantul.</p>
-      <p><code>Embedded Systems</code> <code>IoT</code> <code>Monitoring</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>💡 More Experiments</h4>
