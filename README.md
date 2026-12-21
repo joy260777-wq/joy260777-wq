@@ -70,7 +70,7 @@
     </td>
     <td width="50%" valign="top">
       <h4>💡 More Experiments</h4>
-      <p>Practical prototypes for education, workplace health, and community automation—built to run on accessible hardware.</p>
+      <p>Practical prototypes for education, workplace health, and community automation, built to run on accessible hardware.</p>
       <p><code>AI</code> <code>Automation</code> <code>Open Source</code></p>
     </td>
   </tr>
